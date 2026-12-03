@@ -25,3 +25,7 @@ exclude_patterns = ['build']
 
 html_theme = 'furo'
 html_title = f'cfacv {release}'
+
+html_static_path = ['_static']
+html_logo = '_static/cfacv-logo.png'
+html_favicon = '_static/favicon.ico'
