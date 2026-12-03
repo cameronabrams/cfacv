@@ -1,5 +1,10 @@
 # cfacv
 
+```{image} _static/cfacv-banner.jpg
+:alt: A robot puppeteer at a workbench, working a protein model on strings
+:width: 100%
+```
+
 cfacv is a collective variables implementation for
 [NAMD](https://www.ks.uiuc.edu/Research/namd/) that works through NAMD's
 `tclforces` interface. It implements temperature-accelerated molecular
